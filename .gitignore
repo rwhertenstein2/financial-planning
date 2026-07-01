@@ -1,0 +1,43 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## MAUI / .NET
+*.apk
+*.aab
+*.app
+*.ipa
+*.msix
+*.msixsym
+*.log
+*.cache
+*.pdb
+*.tmp
+
+## NuGet
+packages/
+*.nupkg
+.nuget/
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Local config / secrets
+appsettings.Development.json
+secrets.json
+.env
+
+## Test / coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
